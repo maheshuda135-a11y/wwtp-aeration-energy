@@ -1,0 +1,105 @@
+{
+  "steady_state_values": 61,
+  "steady_state_max_abs_dev_pct": 0.003953878388587316,
+  "dynamic_max_abs_dev_pct": 4.00249131318428,
+  "dynamic": [
+    {
+      "kind": "dynamic S0_open_loop",
+      "variable": "AE",
+      "reference": 3341.3867,
+      "model": 3341.4,
+      "rel_dev_pct": 0.0004
+    },
+    {
+      "kind": "dynamic S0_open_loop",
+      "variable": "PE",
+      "reference": 388.17,
+      "model": 388.17,
+      "rel_dev_pct": 0.0
+    },
+    {
+      "kind": "dynamic S0_open_loop",
+      "variable": "EQ",
+      "reference": 6690.1066,
+      "model": 6690.8,
+      "rel_dev_pct": 0.0104
+    },
+    {
+      "kind": "dynamic S0_open_loop",
+      "variable": "eff_S_NH",
+      "reference": 4.7589,
+      "model": 4.762,
+      "rel_dev_pct": 0.0651
+    },
+    {
+      "kind": "dynamic S0_open_loop",
+      "variable": "eff_N_tot",
+      "reference": 15.5686,
+      "model": 15.57,
+      "rel_dev_pct": 0.009
+    },
+    {
+      "kind": "dynamic S0_open_loop",
+      "variable": "viol_S_NH_pct",
+      "reference": 62.5,
+      "model": 62.514,
+      "rel_dev_pct": 0.0224
+    },
+    {
+      "kind": "dynamic S0_open_loop",
+      "variable": "viol_N_tot_pct",
+      "reference": 8.1845,
+      "model": 8.1857,
+      "rel_dev_pct": 0.0147
+    },
+    {
+      "kind": "dynamic S1_bsm1_default",
+      "variable": "AE",
+      "reference": 3698.3438,
+      "model": 3696.6,
+      "rel_dev_pct": -0.0472
+    },
+    {
+      "kind": "dynamic S1_bsm1_default",
+      "variable": "PE",
+      "reference": 241.0305,
+      "model": 241.72,
+      "rel_dev_pct": 0.2861
+    },
+    {
+      "kind": "dynamic S1_bsm1_default",
+      "variable": "EQ",
+      "reference": 6123.0182,
+      "model": 6113.7,
+      "rel_dev_pct": -0.1522
+    },
+    {
+      "kind": "dynamic S1_bsm1_default",
+      "variable": "eff_S_NH",
+      "reference": 2.5392,
+      "model": 2.5313,
+      "rel_dev_pct": -0.3111
+    },
+    {
+      "kind": "dynamic S1_bsm1_default",
+      "variable": "eff_N_tot",
+      "reference": 16.9245,
+      "model": 16.886,
+      "rel_dev_pct": -0.2275
+    },
+    {
+      "kind": "dynamic S1_bsm1_default",
+      "variable": "viol_S_NH_pct",
+      "reference": 17.1131,
+      "model": 17.271,
+      "rel_dev_pct": 0.9227
+    },
+    {
+      "kind": "dynamic S1_bsm1_default",
+      "variable": "viol_N_tot_pct",
+      "reference": 18.3036,
+      "model": 17.571,
+      "rel_dev_pct": -4.0025
+    }
+  ]
+}

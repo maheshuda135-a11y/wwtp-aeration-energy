@@ -1,0 +1,211 @@
+{
+  "S0_open_loop": {
+    "AE": 3341,
+    "PE": 388,
+    "EQ": 6691,
+    "eff_S_NH": 4.76,
+    "eff_N_tot": 15.57,
+    "viol_S_NH_pct": 62.5,
+    "viol_N_tot_pct": 8.2,
+    "AE_vs_S1_pct": -9.6,
+    "CO2_t_per_year": 494
+  },
+  "S1_bsm1_default": {
+    "AE": 3697,
+    "PE": 242,
+    "EQ": 6114,
+    "eff_S_NH": 2.53,
+    "eff_N_tot": 16.89,
+    "viol_S_NH_pct": 17.3,
+    "viol_N_tot_pct": 17.6,
+    "AE_vs_S1_pct": 0.0,
+    "CO2_t_per_year": 522
+  },
+  "S2_DO_all_2.0": {
+    "AE": 3525,
+    "PE": 241,
+    "EQ": 6073,
+    "eff_S_NH": 2.44,
+    "eff_N_tot": 16.85,
+    "viol_S_NH_pct": 16.7,
+    "viol_N_tot_pct": 17.0,
+    "AE_vs_S1_pct": -4.6,
+    "CO2_t_per_year": 499
+  },
+  "S3_DO_all_1.0": {
+    "AE": 2835,
+    "PE": 314,
+    "EQ": 6813,
+    "eff_S_NH": 5.03,
+    "eff_N_tot": 15.68,
+    "viol_S_NH_pct": 63.5,
+    "viol_N_tot_pct": 11.0,
+    "AE_vs_S1_pct": -23.3,
+    "CO2_t_per_year": 417
+  },
+  "S4_ammonia_based": {
+    "AE": 3598,
+    "PE": 254,
+    "EQ": 6003,
+    "eff_S_NH": 2.73,
+    "eff_N_tot": 15.86,
+    "viol_S_NH_pct": 17.7,
+    "viol_N_tot_pct": 12.8,
+    "AE_vs_S1_pct": -2.7,
+    "CO2_t_per_year": 510
+  },
+  "SW_DO_all_0.5": {
+    "AE": 1873,
+    "PE": 536,
+    "EQ": 21343,
+    "eff_S_NH": 34.41,
+    "eff_N_tot": 36.86,
+    "viol_S_NH_pct": 100.0,
+    "viol_N_tot_pct": 100.0,
+    "AE_vs_S1_pct": -49.3,
+    "CO2_t_per_year": 319
+  },
+  "SW_DO_all_1.5": {
+    "AE": 3189,
+    "PE": 258,
+    "EQ": 6230,
+    "eff_S_NH": 3.13,
+    "eff_N_tot": 16.31,
+    "viol_S_NH_pct": 25.8,
+    "viol_N_tot_pct": 13.4,
+    "AE_vs_S1_pct": -13.7,
+    "CO2_t_per_year": 457
+  },
+  "SW_DO_all_2.5": {
+    "AE": 3894,
+    "PE": 231,
+    "EQ": 6019,
+    "eff_S_NH": 2.09,
+    "eff_N_tot": 17.26,
+    "viol_S_NH_pct": 14.9,
+    "viol_N_tot_pct": 20.2,
+    "AE_vs_S1_pct": 5.3,
+    "CO2_t_per_year": 547
+  },
+  "SW_DO_all_3.0": {
+    "AE": 4320,
+    "PE": 225,
+    "EQ": 6000,
+    "eff_S_NH": 1.88,
+    "eff_N_tot": 17.58,
+    "viol_S_NH_pct": 14.0,
+    "viol_N_tot_pct": 24.7,
+    "AE_vs_S1_pct": 16.9,
+    "CO2_t_per_year": 602
+  },
+  "AB_nh_1.0": {
+    "AE": 3789,
+    "PE": 242,
+    "EQ": 5992,
+    "eff_S_NH": 2.4,
+    "eff_N_tot": 16.46,
+    "viol_S_NH_pct": 16.4,
+    "viol_N_tot_pct": 14.5,
+    "AE_vs_S1_pct": 2.5,
+    "CO2_t_per_year": 534
+  },
+  "AB_nh_2.0": {
+    "AE": 3460,
+    "PE": 265,
+    "EQ": 6067,
+    "eff_S_NH": 3.06,
+    "eff_N_tot": 15.53,
+    "viol_S_NH_pct": 19.8,
+    "viol_N_tot_pct": 11.9,
+    "AE_vs_S1_pct": -6.4,
+    "CO2_t_per_year": 494
+  },
+  "AB_nh_2.5": {
+    "AE": 3361,
+    "PE": 275,
+    "EQ": 6165,
+    "eff_S_NH": 3.43,
+    "eff_N_tot": 15.33,
+    "viol_S_NH_pct": 22.0,
+    "viol_N_tot_pct": 11.5,
+    "AE_vs_S1_pct": -9.1,
+    "CO2_t_per_year": 482
+  },
+  "AB_nh_3.0": {
+    "AE": 3285,
+    "PE": 285,
+    "EQ": 6286,
+    "eff_S_NH": 3.81,
+    "eff_N_tot": 15.22,
+    "viol_S_NH_pct": 25.0,
+    "viol_N_tot_pct": 11.2,
+    "AE_vs_S1_pct": -11.1,
+    "CO2_t_per_year": 473
+  },
+  "T10_DO_all_2.0": {
+    "AE": 2400,
+    "PE": 477,
+    "EQ": 13485,
+    "eff_S_NH": 18.88,
+    "eff_N_tot": 24.43,
+    "viol_S_NH_pct": 100.0,
+    "viol_N_tot_pct": 100.0,
+    "AE_vs_S1_pct": -35.1,
+    "CO2_t_per_year": 381
+  },
+  "T20_DO_all_2.0": {
+    "AE": 3947,
+    "PE": 273,
+    "EQ": 4983,
+    "eff_S_NH": 0.79,
+    "eff_N_tot": 14.49,
+    "viol_S_NH_pct": 0.7,
+    "viol_N_tot_pct": 4.0,
+    "AE_vs_S1_pct": 6.8,
+    "CO2_t_per_year": 559
+  },
+  "T10_ammonia_based": {
+    "AE": 3226,
+    "PE": 285,
+    "EQ": 9986,
+    "eff_S_NH": 10.82,
+    "eff_N_tot": 21.29,
+    "viol_S_NH_pct": 97.8,
+    "viol_N_tot_pct": 100.0,
+    "AE_vs_S1_pct": -12.7,
+    "CO2_t_per_year": 465
+  },
+  "T20_ammonia_based": {
+    "AE": 3189,
+    "PE": 390,
+    "EQ": 4714,
+    "eff_S_NH": 1.69,
+    "eff_N_tot": 11.07,
+    "viol_S_NH_pct": 4.9,
+    "viol_N_tot_pct": 0.0,
+    "AE_vs_S1_pct": -13.7,
+    "CO2_t_per_year": 474
+  },
+  "T10_DO_all_2.0_Qw250": {
+    "AE": 3317,
+    "PE": 220,
+    "EQ": 7040,
+    "eff_S_NH": 3.15,
+    "eff_N_tot": 18.31,
+    "viol_S_NH_pct": 30.1,
+    "viol_N_tot_pct": 55.4,
+    "AE_vs_S1_pct": -10.3,
+    "CO2_t_per_year": 469
+  },
+  "T10_DO_all_2.0_Qw300": {
+    "AE": 3098,
+    "PE": 240,
+    "EQ": 7794,
+    "eff_S_NH": 5.55,
+    "eff_N_tot": 18.84,
+    "viol_S_NH_pct": 65.6,
+    "viol_N_tot_pct": 78.4,
+    "AE_vs_S1_pct": -16.2,
+    "CO2_t_per_year": 442
+  }
+}

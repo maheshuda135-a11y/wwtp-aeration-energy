@@ -1,0 +1,76 @@
+kind,variable,reference,model,rel_dev_pct
+steady state,S_S tank 1,2.8082,2.8082,0.00046708
+steady state,S_S tank 2,1.4588,1.4588,-0.00041189
+steady state,S_S tank 3,1.1495,1.1495,0.0036379
+steady state,S_S tank 4,0.99532,0.99532,0.00039076
+steady state,S_S tank 5,0.88949,0.88949,0.00031476
+steady state,X_I tank 1,1149.1,1149.1,0.0006005
+steady state,X_I tank 2,1149.1,1149.1,0.0006092
+steady state,X_I tank 3,1149.1,1149.1,0.0006092
+steady state,X_I tank 4,1149.1,1149.1,0.0006092
+steady state,X_I tank 5,1149.1,1149.1,0.0006092
+steady state,X_S tank 1,82.135,82.135,9.5772e-06
+steady state,X_S tank 2,76.386,76.386,-1.7226e-05
+steady state,X_S tank 3,64.855,64.855,3.4039e-05
+steady state,X_S tank 4,55.694,55.694,-3.2776e-05
+steady state,X_S tank 5,49.306,49.306,-2.8062e-05
+steady state,X_BH tank 1,2551.8,2551.8,0.00010444
+steady state,X_BH tank 2,2553.4,2553.4,0.00010542
+steady state,X_BH tank 3,2557.1,2557.1,0.0001029
+steady state,X_BH tank 4,2559.2,2559.2,0.00010276
+steady state,X_BH tank 5,2559.3,2559.3,0.0001038
+steady state,X_BA tank 1,148.39,148.39,0.00055905
+steady state,X_BA tank 2,148.31,148.31,0.00056712
+steady state,X_BA tank 3,148.94,148.94,0.00057694
+steady state,X_BA tank 4,149.53,149.53,0.00061733
+steady state,X_BA tank 5,149.8,149.8,0.00056236
+steady state,X_P tank 1,448.85,448.85,0.0013313
+steady state,X_P tank 2,449.52,449.52,0.0013452
+steady state,X_P tank 3,450.41,450.42,0.0013443
+steady state,X_P tank 4,451.31,451.31,0.0013312
+steady state,X_P tank 5,452.21,452.21,0.001334
+steady state,S_O tank 1,0.0042984,0.0042984,0.0010082
+steady state,S_O tank 2,6.3132e-05,6.3132e-05,-0.00014072
+steady state,S_O tank 3,1.7184,1.7184,-0.001292
+steady state,S_O tank 4,2.4289,2.4289,-0.00066802
+steady state,S_O tank 5,0.49094,0.49094,0.00071628
+steady state,S_NO tank 1,5.3699,5.3699,0.00074685
+steady state,S_NO tank 2,3.6619,3.662,0.0018375
+steady state,S_NO tank 3,6.5408,6.5409,0.001255
+steady state,S_NO tank 4,9.299,9.299,-1.2032e-05
+steady state,S_NO tank 5,10.415,10.415,0.00019324
+steady state,S_NH tank 1,7.9179,7.9179,-0.00019675
+steady state,S_NH tank 2,8.3445,8.3444,-0.0010217
+steady state,S_NH tank 3,5.548,5.5479,-0.00099022
+steady state,S_NH tank 4,2.9674,2.9674,-0.0004952
+steady state,S_NH tank 5,1.7334,1.7333,-0.0039539
+steady state,S_ND tank 1,1.2166,1.2166,0.0033264
+steady state,S_ND tank 2,0.88207,0.88206,-0.0005934
+steady state,S_ND tank 3,0.82889,0.82889,-0.00038359
+steady state,S_ND tank 4,0.76679,0.76679,-0.00044843
+steady state,S_ND tank 5,0.68828,0.68828,6.9922e-07
+steady state,X_ND tank 1,5.2849,5.2849,-0.00020059
+steady state,X_ND tank 2,5.0291,5.0291,-0.00025176
+steady state,X_ND tank 3,4.3924,4.3924,0.00063059
+steady state,X_ND tank 4,3.879,3.879,0.00026173
+steady state,X_ND tank 5,3.5272,3.5272,-0.00069541
+steady state,S_ALK tank 1,4.9277,4.9277,0.00020919
+steady state,S_ALK tank 2,5.0802,5.0802,-0.00049568
+steady state,S_ALK tank 3,4.6748,4.6748,-0.00020936
+steady state,S_ALK tank 4,4.2935,4.2935,-0.0010208
+steady state,S_ALK tank 5,4.1256,4.1256,-0.00049978
+steady state,effluent TSS,12.497,12.497,0.00039929
+dynamic S0_open_loop,AE,3341.4,3341.4,0.00039804
+dynamic S0_open_loop,PE,388.17,388.17,0
+dynamic S0_open_loop,EQ,6690.1,6690.8,0.010365
+dynamic S0_open_loop,eff_S_NH,4.7589,4.762,0.065141
+dynamic S0_open_loop,eff_N_tot,15.569,15.57,0.0089925
+dynamic S0_open_loop,viol_S_NH_pct,62.5,62.514,0.0224
+dynamic S0_open_loop,viol_N_tot_pct,8.1845,8.1857,0.014662
+dynamic S1_bsm1_default,AE,3698.3,3696.6,-0.047151
+dynamic S1_bsm1_default,PE,241.03,241.72,0.28606
+dynamic S1_bsm1_default,EQ,6123,6113.7,-0.15218
+dynamic S1_bsm1_default,eff_S_NH,2.5392,2.5313,-0.31112
+dynamic S1_bsm1_default,eff_N_tot,16.924,16.886,-0.22748
+dynamic S1_bsm1_default,viol_S_NH_pct,17.113,17.271,0.92268
+dynamic S1_bsm1_default,viol_N_tot_pct,18.304,17.571,-4.0025

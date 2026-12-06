@@ -1,0 +1,52 @@
+{
+  "days": 1382,
+  "period": "2014-01-01 to 2019-06-27",
+  "mean_inflow_m3_d": 389347.5959479016,
+  "mean_energy_MWh_d": 275.1590890014472,
+  "median_SEC_kWh_m3": 0.7460560890923656,
+  "median_kWh_per_kgN": 11.871982434873523,
+  "mean_influent_mg_L": {
+    "COD": 845.9604341534008,
+    "BOD": 382.06170767004346,
+    "TN": 62.74075180897251,
+    "Am": 39.222302460202606
+  },
+  "winter_JJA_MWh_d": 286.8848620689655,
+  "summer_DJF_MWh_d": 256.6958587896254,
+  "winter_vs_summer_pct": 11.760611730040193,
+  "winter_vs_summer_N_load_pct": -14.628862132061226,
+  "regression": {
+    "target": "daily electricity, MWh/d",
+    "n": 1377,
+    "R2_in_sample": 0.10597030676690655,
+    "R2_leave_one_year_out": 0.05937945885476392,
+    "standardised_effect_MWh_per_1SD": {
+      "Q": [
+        7.098135105196326,
+        1.148785079714895
+      ],
+      "TN": [
+        -4.0894730555044605,
+        1.1872458567135518
+      ],
+      "T": [
+        -11.551797865199708,
+        1.1925604177842553
+      ]
+    },
+    "raw_slope": {
+      "MWh/d per 1000 m3/d": 0.056990713886184215,
+      "MWh/d per mg/L TN": -1.1441789673919334,
+      "MWh/d per degC": -2.167488993356832
+    },
+    "note": "Daily data are autocorrelated, so the standard errors are optimistic; read signs and sizes, not p-values."
+  },
+  "monthly_E_vs_T": {
+    "slope_MWh_per_degC": -3.114790815152767,
+    "R2": 0.5766725054811067
+  },
+  "daily_E_vs_T": {
+    "slope_MWh_per_degC": -2.2409104397573145,
+    "R2": 0.07141032222137644
+  }
+}
