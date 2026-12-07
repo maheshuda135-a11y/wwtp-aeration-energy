@@ -22,6 +22,8 @@ Aeration (blowing air into the biological tanks) is usually the largest single e
 
 **B. The model reproduces the benchmark.** All 59 published steady-state concentrations match within 0.01 %, and the dynamic aeration energy, effluent quality index, NH₄-N and total N match within 0.3 % (open loop and default closed loop). → `results/figB1_validation.png`
 
+![Validation against BSM1](results/figB1_validation.png)
+
 **C. Aeration control (15 °C, dry weather, 7-day averages)**
 
 | Strategy | Aeration energy (kWh/d) | vs. benchmark default | Effluent NH₄-N (mg/L) | Effluent TN (mg/L) | Time above NH₄ limit |
@@ -34,10 +36,16 @@ Aeration (blowing air into the biological tanks) is usually the largest single e
 
 - Controlling oxygen in **all three** aerated tanks instead of only the last one saves 4.6 % aeration energy with the **same or better** effluent.
 - Lowering the oxygen setpoint saves more energy, but ammonium peaks then break the 4 mg/L limit more often. The trade-off curve (`figC2_tradeoff.png`) shows where the sweet spot is. Below about 1 mg/L, nitrification breaks down.
+
+![Energy vs. effluent trade-off](results/figC2_tradeoff.png)
+
+![Aeration control strategies](results/figC1_strategies.png)
 - **Ammonia-based control** gave the cleanest water overall (lowest effluent quality index, lowest total N), but at 15 °C it did not save energy against a well-chosen fixed setpoint. At **20 °C** it saved **19 %** aeration energy against fixed 2.0 mg/L, because warm nitrifiers have spare capacity.
 - At **10 °C** the nitrifiers wash out at the benchmark sludge age (effluent NH₄-N 19 mg/L). Wasting less sludge (385 → 250 m³/d, longer sludge age) brings NH₄-N back to 3.2 mg/L but needs **38 % more aeration energy** than the washed-out case.
 
 **A. Real plant (Melbourne ETP)**
+
+![Monthly energy vs. temperature, Melbourne ETP](results/figA2_monthly_energy_vs_temperature.png)
 
 - Median specific energy **0.75 kWh per m³** treated, **11.9 kWh per kg N** in the influent (plant includes tertiary treatment for Class A recycled water).
 - Electricity is **12 % higher in winter** (Jun–Aug) than in summer (Dec–Feb), although the nitrogen load is **15 % lower** in winter. Monthly electricity follows air temperature (−3.1 MWh/d per °C, R² = 0.58).
